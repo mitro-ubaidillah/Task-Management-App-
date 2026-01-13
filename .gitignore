@@ -1,0 +1,66 @@
+# =========================
+# Go
+# =========================
+# Binary build
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+app
+
+# Test binary
+*.test
+
+# Coverage
+*.out
+
+# Go workspace
+go.work
+go.work.sum
+
+# =========================
+# Environment variables
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Docker
+# =========================
+# Local docker data (optional, if any)
+docker-data/
+postgres-data/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# Node / Frontend (Alpine.js)
+# =========================
+node_modules/
+dist/
+build/
+
+# =========================
+# Temporary files
+# =========================
+tmp/
+temp/
